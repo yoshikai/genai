@@ -1,0 +1,17 @@
+{
+	"private": true,
+	"scripts": {
+		"build": "next build",
+		"dev": "next dev --hostname 0.0.0.0 --port 3000",
+		"start": "next start"
+	},
+	"dependencies": {
+		"firebase": "^11.0.0",
+		"next": "16.2.2",
+		"react": "19.0.0",
+		"react-dom": "19.0.0"
+	},
+	"engines":{
+		"node": ">=18"
+	}
+}
